@@ -1,0 +1,105 @@
+.site-header {
+  background-color: rgb(233, 198, 198);
+  padding: 5px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(238, 126, 126, 0.3);
+}
+.navbar{
+  display: flex;
+  justify-content: center;
+  gap: 40px;  
+  padding: 10px;
+  font-size: 18px;
+}
+
+.navbar div{
+  color:rgba(214, 157, 157, 0.897);
+}
+
+.fonte-titulo {
+  font-size: 40px;
+  font-weight: bold;
+  font-family: Helvetica, sans-serif;
+  color: rgba(146, 81, 81, 0.897); 
+  text-align: center;
+}
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.site-main {
+  padding: 15px;
+}
+
+.content {
+  background-color: rgb(233, 198, 198);
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(238, 126, 126, 0.3);
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px 30px; 
+}
+
+.site-footer {
+  background-color: rgb(233, 198, 198);
+  padding: 10px;
+  text-align: center;
+  width: 100%;
+  margin-top: 50px;
+}
+.galeria{
+  margin: 40px 150px;
+}
+.imagens{
+  display: flex;
+  gap: 20px;
+}
+.imagens img{
+  width: 50%;
+  border-radius: 10px;
+}
+.produtos{
+  margin: 40px 150px;
+}
+.produtos ul{
+  list-style: none;
+  padding: 0%;
+}
+.produtos li{
+  font-size: 18px;
+  background-color:rgba(201, 148, 148, 0.3);
+  color:  rgba(146, 81, 81, 0.897);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+h2{
+  font-size: 20px;
+  font-family: 'Verdana', sans-serif;
+    color: rgba(146, 81, 81, 0.897);
+}
+h3{
+  font-size: 20px;
+  font-family: 'Verdana', sans-serif;
+  color: rgba(146, 81, 81, 0.897);
+}
+p{
+  font-size: 13px;
+  font-family: 'Verdana', sans-serif;
+}
+.bemvindo{
+  text-align: center;
+}
+.osabor{
+  text-align: center;
+}
+hr{
+  background-color:rgba(192, 108, 108, 0.897) ;
+}
+.social-icons img{
+  width: 20px;
+  height: 20px;
+  padding: 10px;
+}
